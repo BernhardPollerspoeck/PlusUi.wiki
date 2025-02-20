@@ -1,6 +1,6 @@
 ## 📌 Navigation
 
-- [⌨️ Controls](ControlOverview)
+- [⌨️ Controls](Control Overview)
   - [UiPageElement](UiPageElement)
   - [Label](Label)
   - [Button](Button)
@@ -8,7 +8,7 @@
   - [Solid](Solid)
   - [VStack / HStack](Stacks)
 - [💡Examples](Examples)
-  - [Basic Page](PageSample)
+  - [Basic Page](Page Sample)
   - [Style / Theme](Styling)
   - [Navigation](Navigation)
 - [⚙️ Setup](Setup)

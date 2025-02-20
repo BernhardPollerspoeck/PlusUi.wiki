@@ -1,5 +1,14 @@
 ## 📌 Navigation
 
-- [🏠 Home](Home)
-- [📖 Dokumentation](ControlOverview)
-- [⚙️ Setup-Anleitung](Setup)
+- [⌨️ Controls](ControlOverview)
+  - [UiPageElement](UiPageElement)
+  - [Label](Label)
+  - [Button](Button)
+  - [Entry](Entry)
+  - [Solid](Solid)
+  - [VStack / HStack](Stacks)
+- [💡Examples](Examples)
+  - [Basic Page](PageSample)
+  - [Style / Theme](Styling)
+  - [Navigation](Navigation)
+- [⚙️ Setup](Setup)

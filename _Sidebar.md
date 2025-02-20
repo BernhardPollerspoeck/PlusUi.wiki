@@ -1,7 +1,5 @@
 ## 📌 Navigation
 
 - [🏠 Home](Home)
-- [📖 Dokumentation](Dokumentation)
+- [📖 Dokumentation](ControlOverview)
 - [⚙️ Setup-Anleitung](Setup)
-- [❓ FAQ](FAQ)
-- [📌 Mehr Infos](https://example.com)

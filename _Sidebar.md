@@ -8,7 +8,7 @@
   - [Solid](Solid)
   - [VStack / HStack](Stacks)
 - [💡Examples](Examples)
-  - [Basic Page](Page Sample)
+  - [Basic Page](PageSample)
   - [Style / Theme](Styling)
   - [Navigation](Navigation)
 - [⚙️ Setup](Setup)

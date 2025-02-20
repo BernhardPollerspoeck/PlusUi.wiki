@@ -1,6 +1,6 @@
 ## 📌 Navigation
 
-- [⌨️ Controls](Control Overview)
+- [⌨️ Controls](ControlOverview)
   - [UiPageElement](UiPageElement)
   - [Label](Label)
   - [Button](Button)

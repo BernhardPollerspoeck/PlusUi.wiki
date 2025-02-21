@@ -9,3 +9,9 @@ All available Methods to configure are:
 - BindTextColor
 - SetHorizontalTextAlignment
 - BindHorizontalTextAlignment
+- SetDesiredSize
+- BindDesiredSize
+- SetDesiredWidth
+- BindDesiredWidth
+- SetDesiredHeight
+- BindDesiredHeight

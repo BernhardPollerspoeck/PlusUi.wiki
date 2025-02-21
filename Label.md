@@ -1,6 +1,14 @@
 Labels display simple text.
 
 All available Methods to configure are:
+- SetBackgroundColor
+- BindBackgroundColor
+- SetMargin
+- BindMargin
+- SetHorizontalAlignment
+- BindHorizontalAlignment
+- SetVerticalAlignment
+- BindVerticalAlignment
 - SetText
 - BindText
 - SetTextSize

@@ -1,6 +1,14 @@
 Entry accepts user keyboard input.
 
 All available Methods to configure are:
+- SetBackgroundColor
+- BindBackgroundColor
+- SetMargin
+- BindMargin
+- SetHorizontalAlignment
+- BindHorizontalAlignment
+- SetVerticalAlignment
+- BindVerticalAlignment
 - SetText
 - BindText
 - SetTextSize

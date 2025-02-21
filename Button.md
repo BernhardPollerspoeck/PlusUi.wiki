@@ -14,3 +14,9 @@ All available Methods to configure are:
 - SetCommand
 - SetCommandParameter
 - BindCommandParameter
+- SetDesiredSize
+- BindDesiredSize
+- SetDesiredWidth
+- BindDesiredWidth
+- SetDesiredHeight
+- BindDesiredHeight
